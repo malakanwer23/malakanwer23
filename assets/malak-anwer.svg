@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 252" width="1120" height="252" role="img" aria-labelledby="title">
+<title id="title">Malak Anwer — Software testing and data analysis</title>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#adbbb3"/></pattern></defs>
+<rect width="1120" height="252" rx="14" fill="#f5f3eb"/>
+<rect x="670" y="18" width="425" height="216" fill="url(#grid)"/>
+<text x="46" y="133" font-size="99" font-family="Georgia, 'Liberation Serif', serif" fill="#123e39">Malak Anwer</text>
+<text x="52" y="190" font-size="30" font-family="Arial, sans-serif" fill="#25584d">Software testing and data analysis</text>
+<g stroke="#17483e" stroke-width="3" stroke-linejoin="round">
+<path d="M727 163 882 92 1050 157 894 232Z" fill="#17483e"/>
+<path d="M727 135 882 64 1050 129 894 204Z" fill="#a9cfc0"/>
+<path d="M727 105 882 34 1050 99 894 174Z" fill="#fffef9"/>
+<path d="M774 104 884 54M811 120 922 69M847 135 958 84" stroke="#b3ccc0" stroke-width="2"/>
+<path d="M835 103 884 123 949 54" fill="none" stroke="#c44e29" stroke-linecap="round" stroke-width="13"/>
+</g></svg>
