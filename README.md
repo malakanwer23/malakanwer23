@@ -8,19 +8,27 @@ I’m a software engineering student at **Ain Shams University** in Cairo. I’m
 
 ### [Restaurant reservations in Oracle](https://github.com/malakanwer23/oracle-forms-database)
 
-What happens if a reservation refers to a customer who doesn’t exist? Our team built five Oracle Forms screens backed by a relational database. The [database review covers four checks](https://github.com/malakanwer23/oracle-forms-database/blob/main/docs/review.md), including missing references, duplicate keys and cancelled edits.
+[![Oracle database schema for the restaurant reservation system, with five Oracle Forms screens](assets/oracle-reservations.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7421103539621613568/)
 
-### [US vaccination and mortality](https://github.com/malakanwer23/us-vaccination-mortality-analysis)
+Our team built five Oracle Forms screens to manage restaurant bookings. The review guide explores what happens when a reservation refers to a customer who doesn’t exist.
 
-We used R to study 878 observations from Our World in Data. Vaccination coverage and reported COVID-19 death rates had a correlation of **−0.63**. Both changed over time, which makes it difficult to separate their relationship from the broader trend.
+[View the presentation](https://www.linkedin.com/feed/update/urn:li:activity:7421103539621613568/) · [Database checks](https://github.com/malakanwer23/oracle-forms-database/blob/main/docs/review.md)
+
+### [US vaccination and mortality, 2020–2023](https://github.com/malakanwer23/us-vaccination-mortality-analysis)
+
+[![Scatter plot of vaccination coverage and COVID-19 death rates across 878 observations, with a correlation of −0.63](assets/statistical-analysis.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)
+
+We used R to analyze data from Our World in Data. Higher vaccination coverage tended to coincide with lower reported COVID-19 death rates. Both measures changed over time, so the correlation alone can’t establish causation.
+
+[Read the report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/) · [Analysis notes](https://github.com/malakanwer23/us-vaccination-mortality-analysis/blob/main/docs/review.md)
 
 ### [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
 
-Our C++ and SFML shooter placed **fifth** in the Structured Programming Competition at Ain Shams. The final stage starts with a pistol and gets harder as the player gains experience.
+[![Survival mode in Void Warrior, our fifth-place C++ and SFML game](assets/void-warrior.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/)
 
-[![Void Warrior survival mode, with the player surrounded by enemies](https://raw.githubusercontent.com/malakanwer23/void-warrior-sfml/main/assets/survival.jpg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
+Our team placed fifth in the Structured Programming Competition at Ain Shams University. In the final stage, players start with a pistol and unlock an assault rifle by defeating vampires.
 
-[Watch the gameplay on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
+[Watch the gameplay](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/) · [Playtest guide](https://github.com/malakanwer23/void-warrior-sfml/blob/main/docs/review.md)
 
 ## Training and leadership
 
