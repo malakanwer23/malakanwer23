@@ -24,11 +24,11 @@ We used R to analyze data from Our World in Data. Higher vaccination coverage te
 
 ### [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
 
-[![Survival mode in Void Warrior, our fifth-place C++ and SFML game](assets/void-warrior.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/)
+[![Survival mode in Void Warrior, our fifth-place C++ and SFML game](assets/void-warrior.svg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
 
 Our team placed fifth in the Structured Programming Competition at Ain Shams University. In the final stage, players start with a pistol and unlock an assault rifle by defeating vampires.
 
-[Watch the gameplay](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/) · [Playtest guide](https://github.com/malakanwer23/void-warrior-sfml/blob/main/docs/review.md)
+[Watch the gameplay](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/) · [Playtest guide](https://github.com/malakanwer23/void-warrior-sfml/blob/main/docs/review.md)
 
 ## Training and leadership
 
